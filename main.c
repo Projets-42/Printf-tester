@@ -6,7 +6,7 @@
 /*   By: victor <victor.horel@learner.42.tech>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/14 19:15:24 by victor            #+#    #+#             */
-/*   Updated: 2026/05/26 14:36:29 by victor           ###   ########.fr       */
+/*   Updated: 2026/05/26 16:33:37 by victor           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@ static void	ft_test_all(void);
 int	main(int argc, char **argv)
 {
 	char	*sep;
-	
+
 	sep = "--------------------------------------------------";
 	ft_remove_logfiles();
 	if (argc == 2)
