@@ -2,11 +2,12 @@ NAME = tester
 
 CC = cc
 CFLAGS = -Wall -Wextra -Werror
+INCLUDES = -I. -Itests
 
 SOURCES = main.c \
           ft_tester.c \
+		  ft_parse_tester_format.c \
           ft_putbuffer_fd.c \
-          ft_parse_tester_format.c \
           tests/ft_test_c.c \
           tests/ft_test_s.c \
           tests/ft_test_p.c \
@@ -30,7 +31,7 @@ $(NAME): $(OBJECTS)
 	$(CC) $(CFLAGS) $(OBJECTS) $(PRINTF) -o $(NAME)
 
 %.o: %.c
-	$(CC) $(CFLAGS) -c $< -o $@
+	$(CC) $(CFLAGS) $(INCLUDES) -c $< -o $@
 
 a: $(NAME)
 	./$(NAME)
@@ -72,6 +73,8 @@ clean:
 fclean: clean
 	rm -f $(NAME)
 	make fclean -C $(PRINTF_DIR)
+	rm -f SUCCED_LOG.txt
+	rm -f FAILED_LOG.txt
 
 re: fclean all
 
