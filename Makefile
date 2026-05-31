@@ -2,12 +2,24 @@ NAME = tester
 
 CC = cc
 CFLAGS = -Wall -Wextra -Werror
-INCLUDES = -I. -Itests
+INCLUDES = -I.
 
 SOURCES = main.c \
           ft_tester.c \
 		  ft_parse_tester_format.c \
-          ft_putbuffer_fd.c \
+          utils/ft_putbuffer_fd.c \
+		  utils/ft_isflag.c \
+		  utils/ft_isspecifier.c \
+		  utils/ft_putptr_fd.c \
+		  utils/ft_putu64_fd.c \
+		  utils/ft_putbase_u64_fd.c \
+		  utils/ft_isdigit.c \
+		  utils/ft_putstr_fd.c \
+		  utils/ft_putendl_fd.c \
+		  utils/ft_putnbr_fd.c \
+		  utils/ft_strlen.c \
+		  utils/ft_strncmp.c \
+		  utils/ft_memcmp.c \
           tests/ft_test_c.c \
           tests/ft_test_s.c \
           tests/ft_test_p.c \
